@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-agentic-app@latest .)"
+      "Bash(npx create-agentic-app@latest .)",
+      "Bash(pnpm install:*)",
+      "Bash(npm install:*)"
     ]
   }
 }
