@@ -1,4 +1,4 @@
-# 0. Agentic Coding Boilerplate - AI Assistant Guidelines
+# 0. Create: Agentic Coding Boilerplate - AI Assistant Guidelines
      npx create-agentic-app@latest . 
 
 # 0.1 Next steps (from the scaffold):
