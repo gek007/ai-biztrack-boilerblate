@@ -25,7 +25,7 @@ export interface StorageConfig {
  * Default storage configuration
  */
 const DEFAULT_CONFIG: Required<StorageConfig> = {
-  maxSize: 5 * 1024 * 1024, // 5MB
+  maxSize: 25 * 1024 * 1024, // 25MB
   allowedTypes: [
     // Images
     "image/jpeg",
@@ -33,6 +33,8 @@ const DEFAULT_CONFIG: Required<StorageConfig> = {
     "image/gif",
     "image/webp",
     "image/svg+xml",
+    "image/heic",
+    "image/heif",
     // Documents
     "application/pdf",
     "text/plain",
@@ -51,6 +53,8 @@ const ALLOWED_EXTENSIONS = new Set([
   ".gif",
   ".webp",
   ".svg",
+  ".heic",
+  ".heif",
   ".pdf",
   ".txt",
   ".csv",

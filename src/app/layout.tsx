@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { DM_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -6,48 +6,50 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
 import type { Metadata } from "next";
 
-const geistSans = Geist({
+const dmSans = DM_Sans({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const geistMono = Geist_Mono({
+const jetbrainsMono = JetBrains_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  weight: ["400", "500"],
 });
 
 export const metadata: Metadata = {
   title: {
-    default: "Agentic Coding Boilerplate",
-    template: "%s | Agentic Coding Boilerplate",
+    default: "BizTrack — Business Income & Expense Tracker",
+    template: "%s | BizTrack",
   },
   description:
-    "Complete agentic coding boilerplate with authentication, database, AI integration, and modern tooling - perfect for building AI-powered applications and autonomous agents by Leon van Zyl",
+    "Track income and expenses, attach receipts and invoices, view real-time dashboards, and generate tax-ready reports. The financial hub built for small business owners.",
   keywords: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "AI",
-    "OpenRouter",
-    "Boilerplate",
-    "Authentication",
-    "PostgreSQL",
+    "business expense tracker",
+    "income tracker",
+    "receipt management",
+    "tax reports",
+    "small business finance",
+    "invoice management",
+    "financial dashboard",
+    "bookkeeping",
   ],
-  authors: [{ name: "Leon van Zyl" }],
-  creator: "Leon van Zyl",
+  authors: [{ name: "BizTrack" }],
+  creator: "BizTrack",
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "Agentic Coding Boilerplate",
-    title: "Agentic Coding Boilerplate",
+    siteName: "BizTrack",
+    title: "BizTrack — Business Income & Expense Tracker",
     description:
-      "Complete agentic coding boilerplate with authentication, database, AI integration, and modern tooling",
+      "Track income and expenses, attach receipts, view dashboards, and generate tax-ready reports for your small business.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agentic Coding Boilerplate",
+    title: "BizTrack — Business Income & Expense Tracker",
     description:
-      "Complete agentic coding boilerplate with authentication, database, AI integration, and modern tooling",
+      "Track income and expenses, attach receipts, view dashboards, and generate tax-ready reports for your small business.",
   },
   robots: {
     index: true,
@@ -55,25 +57,21 @@ export const metadata: Metadata = {
   },
 };
 
-// JSON-LD structured data for SEO
-const jsonLd = {
+// JSON-LD is a static constant derived from hardcoded values — safe for inline rendering
+const jsonLdString = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "Agentic Coding Boilerplate",
+  name: "BizTrack",
   description:
-    "Complete agentic coding boilerplate with authentication, database, AI integration, and modern tooling",
-  applicationCategory: "DeveloperApplication",
+    "Track income and expenses, attach receipts and invoices, view real-time dashboards, and generate tax-ready reports for your small business.",
+  applicationCategory: "BusinessApplication",
   operatingSystem: "Any",
   offers: {
     "@type": "Offer",
     price: "0",
     priceCurrency: "USD",
   },
-  author: {
-    "@type": "Person",
-    name: "Leon van Zyl",
-  },
-};
+});
 
 export default function RootLayout({
   children,
@@ -85,11 +83,11 @@ export default function RootLayout({
       <head>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdString }}
         />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${dmSans.variable} ${jetbrainsMono.variable} font-sans antialiased`}
       >
         <ThemeProvider
           attribute="class"

@@ -1,4 +1,6 @@
-# 0. Create: Agentic Coding Boilerplate - AI Assistant Guidelines
+# Flow of App Design  
+
+# 0. Boilerplate: Agentic Coding Boilerplate - AI Assistant Guidelines
      npx create-agentic-app@latest . 
 
 # 0.1 Next steps (from the scaffold):
@@ -24,7 +26,14 @@ Hi Claude. Please, create a product requirements document for a web app that I'm
 
 # 4. Srore ready implemenattion plan under .claude/plans/biztrack-implementation-plan.md  
 
-# 5. Kick off the implementation !!!
+# 5. Implementation step:  UI Fronend design - > In Claude Desktop App     
+
+    I need you to create UI design system for our app.
+    I have attached some important context on what the app is about.
+    Use your frontend-design skills to create something unique and modern.
+    Replace the landing page of this boilerplate with a suitable landing page for our app.
+    DO NOT implement any of the backend features yet, focus only on the home page and the design system.
+
 
 
 
