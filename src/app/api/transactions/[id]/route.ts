@@ -118,7 +118,12 @@ export async function GET(
       db
         .select()
         .from(attachment)
-        .where(eq(attachment.transactionId, id)),
+        .where(
+          and(
+            eq(attachment.transactionId, id),
+            eq(attachment.userId, session.user.id)
+          )
+        ),
     ]);
 
     // Strip userId from response
@@ -250,7 +255,12 @@ export async function DELETE(
     const attachments = await db
       .select()
       .from(attachment)
-      .where(eq(attachment.transactionId, id));
+      .where(
+        and(
+          eq(attachment.transactionId, id),
+          eq(attachment.userId, session.user.id)
+        )
+      );
 
     for (const att of attachments) {
       try {

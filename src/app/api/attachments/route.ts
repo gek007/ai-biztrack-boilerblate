@@ -1,7 +1,7 @@
 import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { attachment } from "@/lib/schema";
+import { attachment, transaction } from "@/lib/schema";
 import { eq, and } from "drizzle-orm";
 import { upload } from "@/lib/storage";
 
@@ -55,6 +55,29 @@ export async function POST(req: Request) {
       return Response.json({ error: "No file provided" }, { status: 400 });
     }
 
+    let ownedTransactionId: string | null = null;
+    if (typeof transactionId === "string" && transactionId.length > 0) {
+      const [existingTransaction] = await db
+        .select({ id: transaction.id })
+        .from(transaction)
+        .where(
+          and(
+            eq(transaction.id, transactionId),
+            eq(transaction.userId, session.user.id)
+          )
+        )
+        .limit(1);
+
+      if (!existingTransaction) {
+        return Response.json(
+          { error: "Transaction not found" },
+          { status: 404 }
+        );
+      }
+
+      ownedTransactionId = existingTransaction.id;
+    }
+
     // Read file into buffer
     const arrayBuffer = await file.arrayBuffer();
     const buffer = Buffer.from(arrayBuffer);
@@ -75,10 +98,7 @@ export async function POST(req: Request) {
       .insert(attachment)
       .values({
         userId: session.user.id,
-        transactionId:
-          typeof transactionId === "string" && transactionId.length > 0
-            ? transactionId
-            : null,
+        transactionId: ownedTransactionId,
         filename,
         originalFilename,
         mimeType,
