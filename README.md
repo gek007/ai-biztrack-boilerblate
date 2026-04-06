@@ -1,3 +1,5 @@
+https://youtu.be/JQ86N3WOAh4
+
 # Agentic Coding Boilerplate
 
 A complete agentic coding boilerplate with authentication, PostgreSQL database, AI chat functionality, and modern UI components - perfect for building AI-powered applications and autonomous agents.
@@ -16,15 +18,11 @@ A complete agentic coding boilerplate with authentication, PostgreSQL database, 
 
 Watch the complete walkthrough of this agentic coding template:
 
-[![Agentic Coding Boilerplate Tutorial](https://img.youtube.com/vi/JQ86N3WOAh4/maxresdefault.jpg)](https://youtu.be/JQ86N3WOAh4)
-
-<a href="https://youtu.be/JQ86N3WOAh4" target="_blank" rel="noopener noreferrer">🔗 Watch on YouTube</a>
 
 ## ☕ Support This Project
 
 If this boilerplate helped you build something awesome, consider buying me a coffee!
 
-[![Buy me a coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/leonvanzyl)
 
 ## 📋 Prerequisites
 
