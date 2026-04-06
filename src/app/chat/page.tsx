@@ -11,7 +11,7 @@ import { useSession } from "@/lib/auth-client";
 import type { Components } from "react-markdown";
 
 const H1: React.FC<React.HTMLAttributes<HTMLHeadingElement>> = (props) => (
-  <h1 className="mt-2 mb-3 text-2xl font-bold" {...props} />
+  <h1 className="mt-2 mb-3 text-2xl font-bold tracking-tight" {...props} />
 );
 const H2: React.FC<React.HTMLAttributes<HTMLHeadingElement>> = (props) => (
   <h2 className="mt-2 mb-2 text-xl font-semibold" {...props} />
@@ -169,7 +169,7 @@ function CopyButton({ text }: { text: string }) {
       title="Copy to clipboard"
     >
       {copied ? (
-        <Check className="h-3.5 w-3.5 text-green-500" />
+        <Check className="h-3.5 w-3.5 text-success" />
       ) : (
         <Copy className="h-3.5 w-3.5 text-muted-foreground" />
       )}
@@ -247,7 +247,7 @@ export default function ChatPage() {
     <div className="container mx-auto px-4 py-8">
       <div className="max-w-4xl mx-auto">
         <div className="flex justify-between items-center mb-6 pb-4 border-b">
-          <h1 className="text-2xl font-bold">AI Chat</h1>
+          <h1 className="text-2xl font-bold tracking-tight">AI Chat</h1>
           <div className="flex items-center gap-4">
             <span className="text-sm text-muted-foreground">
               Welcome, {session.user.name}!

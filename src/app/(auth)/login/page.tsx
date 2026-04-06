@@ -32,7 +32,7 @@ export default async function LoginPage({
         </CardHeader>
         <CardContent className="flex flex-col items-center">
           {reset === "success" && (
-            <p className="mb-4 text-sm text-green-600 dark:text-green-400">
+            <p className="mb-4 text-sm text-success">
               Password reset successfully. Please sign in with your new password.
             </p>
           )}

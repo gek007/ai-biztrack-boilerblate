@@ -75,7 +75,7 @@ export default function ProfilePage() {
           <ArrowLeft className="h-4 w-4" />
           Back
         </Button>
-        <h1 className="text-3xl font-bold">Your Profile</h1>
+        <h1 className="text-3xl font-bold tracking-tight">Your Profile</h1>
       </div>
 
       <div className="grid gap-6">
@@ -94,14 +94,14 @@ export default function ProfilePage() {
                 </AvatarFallback>
               </Avatar>
               <div className="space-y-2">
-                <h2 className="text-2xl font-semibold">{user.name}</h2>
+                <h2 className="text-2xl font-semibold tracking-tight">{user.name}</h2>
                 <div className="flex items-center gap-2 text-muted-foreground">
                   <Mail className="h-4 w-4" />
                   <span>{user.email}</span>
                   {user.emailVerified && (
                     <Badge
                       variant="outline"
-                      className="text-green-600 border-green-600"
+                      className="text-success border-success"
                     >
                       <Shield className="h-3 w-3 mr-1" />
                       Verified
@@ -144,7 +144,7 @@ export default function ProfilePage() {
                   {user.emailVerified && (
                     <Badge
                       variant="outline"
-                      className="text-green-600 border-green-600"
+                      className="text-success border-success"
                     >
                       Verified
                     </Badge>
@@ -195,7 +195,7 @@ export default function ProfilePage() {
             <div className="space-y-4">
               <div className="flex items-center justify-between p-4 border rounded-lg">
                 <div className="flex items-center space-x-3">
-                  <div className="h-2 w-2 bg-green-500 rounded-full"></div>
+                  <div className="h-2 w-2 bg-success rounded-full"></div>
                   <div>
                     <p className="font-medium">Current Session</p>
                     <p className="text-sm text-muted-foreground">Active now</p>
@@ -203,7 +203,7 @@ export default function ProfilePage() {
                 </div>
                 <Badge
                   variant="outline"
-                  className="text-green-600 border-green-600"
+                  className="text-success border-success"
                 >
                   Active
                 </Badge>

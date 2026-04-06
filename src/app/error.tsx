@@ -22,7 +22,7 @@ export default function Error({
         <div className="flex justify-center mb-6">
           <AlertCircle className="h-16 w-16 text-destructive" />
         </div>
-        <h1 className="text-2xl font-bold mb-4">Something went wrong</h1>
+        <h1 className="text-2xl font-bold tracking-tight mb-4">Something went wrong</h1>
         <p className="text-muted-foreground mb-6">
           An unexpected error occurred. Please try again or contact support if
           the problem persists.

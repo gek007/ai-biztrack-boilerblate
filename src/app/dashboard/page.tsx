@@ -25,7 +25,7 @@ export default function DashboardPage() {
         <div className="max-w-3xl mx-auto text-center">
           <div className="mb-8">
             <Lock className="w-16 h-16 mx-auto mb-4 text-muted-foreground" />
-            <h1 className="text-2xl font-bold mb-2">Protected Page</h1>
+            <h1 className="text-2xl font-bold tracking-tight mb-2">Protected Page</h1>
             <p className="text-muted-foreground mb-6">
               You need to sign in to access the dashboard
             </p>
@@ -39,7 +39,7 @@ export default function DashboardPage() {
   return (
     <div className="container mx-auto p-6">
       <div className="flex justify-between items-center mb-8">
-        <h1 className="text-3xl font-bold">Dashboard</h1>
+        <h1 className="text-3xl font-bold tracking-tight">Dashboard</h1>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

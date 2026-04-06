@@ -163,7 +163,7 @@ function StatPreview({
   return (
     <div className="rounded-lg border bg-background p-4 space-y-1">
       <p className="text-xs text-muted-foreground font-medium">{label}</p>
-      <p className="text-xl font-bold tracking-tight">{value}</p>
+      <p className="text-xl font-bold font-mono tracking-tight">{value}</p>
       <p
         className={`text-xs font-medium ${
           neutral
@@ -229,7 +229,7 @@ function FeaturesSection() {
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
             Everything you need to stay on top
           </h2>
-          <p className="text-muted-foreground max-w-lg mx-auto">
+          <p className="text-muted-foreground max-w-lg mx-auto leading-relaxed">
             Stop juggling spreadsheets, email attachments, and paper receipts.
             BizTrack puts it all in one place.
           </p>
@@ -345,7 +345,7 @@ function CtaSection() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
               Ready to take control of your finances?
             </h2>
-            <p className="text-muted-foreground max-w-md mx-auto">
+            <p className="text-muted-foreground max-w-md mx-auto leading-relaxed">
               Join small business owners who use BizTrack to stay organized, save
               time at tax season, and always know where their money is going.
             </p>

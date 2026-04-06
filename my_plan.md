@@ -3,7 +3,7 @@
 # 0. Boilerplate: Agentic Coding Boilerplate - AI Assistant Guidelines
      npx create-agentic-app@latest . 
 
-# 0.1 Next steps (from the scaffold):
+# 0.1 Next steps (from the scaffold): run DB with Docker !!!
 
     Update .env with your API keys and database credentials
     Start the database: docker compose up -d
@@ -34,8 +34,15 @@ Hi Claude. Please, create a product requirements document for a web app that I'm
     Replace the landing page of this boilerplate with a suitable landing page for our app.
     DO NOT implement any of the backend features yet, focus only on the home page and the design system.
 
+# 6. Check Loop
 
+/loop I need you to review the UI in our application and ensure that the design system is being followed in the /docs/design-system. 
+If something is not correct, then fix it yourself. It is important for the pages and components to have consistency. Run every 10 minutes 
 
+# 7. Implementation main step:
+
+G:\__VSCode\ai-biztrack-boilerblate\.claude\plans\biztrack-implementation-plan.md 
+please go ahead and implement this solution. Now I don't want you to do the work yourself. Instead, I want you to split up the work and kick off multiple background agents to implement the actual solution. 
 
 
 
