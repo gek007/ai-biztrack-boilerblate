@@ -1,0 +1,4 @@
+
+> agentic-coding-starter-kit@1.1.2 typecheck G:\__VSCode\ai-biztrack-boilerblate
+> tsc --noEmit
+

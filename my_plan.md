@@ -18,7 +18,7 @@ Hi Claude. Please, create a product requirements document for a web app that I'm
 
 # 3. Get back to Claude Code CLI :  
 
-   reference to @BizTrack_PRD.docx
+   Hey Claude, reference to @BizTrack_PRD.docx
    Please use this PRD instead.
    Please adjust the PRD to fit our project tech stack.
    Please ask clarifying questions!
@@ -28,7 +28,7 @@ Hi Claude. Please, create a product requirements document for a web app that I'm
 
 # 5. Implementation step:  UI Fronend design - > In Claude Desktop App     
 
-    I need you to create UI design system for our app.
+    Hey Claude,I need you to create UI design system for our app.
     I have attached some important context on what the app is about.
     Use your frontend-design skills to create something unique and modern.
     Replace the landing page of this boilerplate with a suitable landing page for our app.
@@ -36,13 +36,17 @@ Hi Claude. Please, create a product requirements document for a web app that I'm
 
 # 6. Check Loop
 
-/loop I need you to review the UI in our application and ensure that the design system is being followed in the /docs/design-system. 
+/loop Hey Claude, I need you to review the UI in our application and ensure that the design system is being followed in the /docs/design-system. 
 If something is not correct, then fix it yourself. It is important for the pages and components to have consistency. Run every 10 minutes 
 
 # 7. Implementation main step:
 
 G:\__VSCode\ai-biztrack-boilerblate\.claude\plans\biztrack-implementation-plan.md 
-please go ahead and implement this solution. Now I don't want you to do the work yourself. Instead, I want you to split up the work and kick off multiple background agents to implement the actual solution. 
+Hey Claude, please go ahead and implement this solution. Now I don't want you to do the work yourself. Instead, I want you to split up the work and kick off multiple background agents to implement the actual solution. 
+
+# 8. AI Validation 
+
+Hey Claude, I need you to test the application. Please go to the entire flow of creating a user and then adding income and expanding items. In other words, I want to test this app end to end.
 
 
 

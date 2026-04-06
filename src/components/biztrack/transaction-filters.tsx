@@ -69,7 +69,7 @@ export function TransactionFilters({ onFilterChange, isLoading }: TransactionFil
 
   const setCategoryFilter = (v: string) => {
     const next = { ...filtersRef.current };
-    if (v) {
+    if (v && v !== "all") {
       next.categoryId = v;
     } else {
       delete next.categoryId;
@@ -153,7 +153,7 @@ export function TransactionFilters({ onFilterChange, isLoading }: TransactionFil
       </Select>
 
       <Select
-        value={localFilters.categoryId ?? ""}
+        value={localFilters.categoryId ?? "all"}
         onValueChange={setCategoryFilter}
         disabled={disabled}
       >
@@ -161,7 +161,7 @@ export function TransactionFilters({ onFilterChange, isLoading }: TransactionFil
           <SelectValue placeholder="All categories" />
         </SelectTrigger>
         <SelectContent>
-          <SelectItem value="">All categories</SelectItem>
+          <SelectItem value="all">All categories</SelectItem>
           {categories.map((cat) => (
             <SelectItem key={cat.id} value={cat.id}>
               {cat.name}
