@@ -3,7 +3,9 @@
     "allow": [
       "Bash(npx create-agentic-app@latest .)",
       "Bash(pnpm install:*)",
-      "Bash(npm install:*)"
+      "Bash(npm install:*)",
+      "Bash(npx claude-code-templates@latest:*)",
+      "Bash(npx skills:*)"
     ]
   }
 }
