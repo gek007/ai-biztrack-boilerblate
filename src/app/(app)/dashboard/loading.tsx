@@ -41,6 +41,15 @@ export default function DashboardLoading() {
         ))}
       </div>
 
+      <Card>
+        <CardHeader>
+          <Skeleton className="h-5 w-48" />
+        </CardHeader>
+        <CardContent>
+          <Skeleton className="h-[250px] w-full" />
+        </CardContent>
+      </Card>
+
       {/* Recent transactions skeleton */}
       <Card>
         <CardHeader>
