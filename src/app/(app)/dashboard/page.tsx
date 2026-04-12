@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import {
   ArrowLeftRight,
   BarChart3,
+  CircleDollarSign,
   PieChart,
   TrendingDown,
   TrendingUp,
@@ -11,6 +12,7 @@ import {
 import { toast } from "sonner";
 import { CategoryDonut } from "@/components/biztrack/category-donut";
 import { IncomeExpenseChart } from "@/components/biztrack/income-expense-chart";
+import { IncomeExpensePie } from "@/components/biztrack/income-expense-pie";
 import { RecentTransactions } from "@/components/biztrack/recent-transactions";
 import { StatCard } from "@/components/biztrack/stat-card";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -176,6 +178,22 @@ export default function DashboardPage() {
           </CardContent>
         </Card>
       </div>
+
+      <Card>
+        <CardHeader>
+          <CardTitle className="flex items-center gap-2">
+            <CircleDollarSign className="h-4 w-4 text-muted-foreground" />
+            Income vs expenses (totals)
+          </CardTitle>
+        </CardHeader>
+        <CardContent>
+          <IncomeExpensePie
+            totalIncome={data?.totalIncome ?? 0}
+            totalExpenses={data?.totalExpenses ?? 0}
+            isLoading={loading}
+          />
+        </CardContent>
+      </Card>
 
       {/* Recent transactions */}
       <Card>
