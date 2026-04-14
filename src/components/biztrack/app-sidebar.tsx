@@ -44,21 +44,21 @@ export function AppSidebar({ className, onNavigate }: AppSidebarProps) {
   return (
     <aside
       className={cn(
-        "flex w-64 flex-col border-r bg-card",
+        "flex w-64 flex-col border-r border-border/80 bg-sidebar/95 backdrop-blur-sm",
         className
       )}
       role="navigation"
       aria-label="App navigation"
     >
       {/* Branding */}
-      <div className="flex h-16 items-center gap-2.5 border-b px-6">
+      <div className="flex h-16 items-center gap-2.5 border-b border-border/80 px-6">
         <div
-          className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground"
+          className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm shadow-primary/20"
           aria-hidden="true"
         >
           <Landmark className="h-4 w-4" />
         </div>
-        <span className="text-lg font-bold tracking-tight text-foreground">
+        <span className="font-display text-lg font-semibold tracking-tight text-foreground">
           Biz<span className="text-primary">Track</span>
         </span>
       </div>
@@ -73,10 +73,10 @@ export function AppSidebar({ className, onNavigate }: AppSidebarProps) {
               href={href}
               {...(onNavigate && { onClick: onNavigate })}
               className={cn(
-                "flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm transition-colors",
+                "relative flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm transition-all duration-200",
                 active
-                  ? "bg-primary/10 font-medium text-primary"
-                  : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                  ? "bg-primary/12 font-medium text-primary shadow-sm shadow-primary/5 before:absolute before:left-0 before:top-1/2 before:h-7 before:w-[3px] before:-translate-y-1/2 before:rounded-full before:bg-primary"
+                  : "text-muted-foreground hover:bg-accent/80 hover:text-foreground"
               )}
               aria-current={active ? "page" : undefined}
             >

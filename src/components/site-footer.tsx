@@ -4,16 +4,19 @@ export function SiteFooter() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t bg-muted/30" role="contentinfo">
-      <div className="container mx-auto px-4 py-10">
-        <div className="flex flex-col md:flex-row justify-between items-start gap-8">
+    <footer
+      className="border-t border-border/80 bg-gradient-to-b from-muted/40 to-muted/20"
+      role="contentinfo"
+    >
+      <div className="container mx-auto px-4 py-12">
+        <div className="flex flex-col items-start justify-between gap-8 md:flex-row">
           {/* Brand */}
           <div className="space-y-3">
             <div className="flex items-center gap-2.5">
-              <div className="flex items-center justify-center w-7 h-7 rounded-md bg-primary text-primary-foreground">
-                <Landmark className="h-3.5 w-3.5" />
+              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm shadow-primary/15">
+                <Landmark className="h-4 w-4" />
               </div>
-              <span className="text-base font-bold tracking-tight">
+              <span className="font-display text-base font-semibold tracking-tight">
                 Biz<span className="text-primary">Track</span>
               </span>
             </div>
@@ -26,7 +29,7 @@ export function SiteFooter() {
           {/* Links */}
           <div className="grid grid-cols-2 gap-x-16 gap-y-4 text-sm">
             <div className="space-y-2.5">
-              <h4 className="font-semibold text-foreground text-xs uppercase tracking-wider">
+              <h4 className="text-xs font-semibold uppercase tracking-widest text-foreground">
                 Product
               </h4>
               <ul className="space-y-1.5 text-muted-foreground">
@@ -48,7 +51,7 @@ export function SiteFooter() {
               </ul>
             </div>
             <div className="space-y-2.5">
-              <h4 className="font-semibold text-foreground text-xs uppercase tracking-wider">
+              <h4 className="text-xs font-semibold uppercase tracking-widest text-foreground">
                 Legal
               </h4>
               <ul className="space-y-1.5 text-muted-foreground">

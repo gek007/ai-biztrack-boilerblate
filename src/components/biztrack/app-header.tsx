@@ -60,7 +60,7 @@ export function AppHeader({ user }: AppHeaderProps) {
 
   return (
     <header
-      className="sticky top-0 z-40 h-16 border-b bg-background/80 backdrop-blur-lg"
+      className="sticky top-0 z-40 h-16 border-b border-border/80 bg-background/75 shadow-sm shadow-primary/[0.03] backdrop-blur-xl supports-[backdrop-filter]:bg-background/65"
       role="banner"
     >
       <div className="flex h-full items-center justify-between px-4 lg:px-6">
@@ -89,7 +89,7 @@ export function AppHeader({ user }: AppHeaderProps) {
             >
               <Landmark className="h-4 w-4" />
             </div>
-            <span className="text-lg font-bold tracking-tight text-foreground">
+            <span className="font-display text-lg font-semibold tracking-tight text-foreground">
               Biz<span className="text-primary">Track</span>
             </span>
           </Link>

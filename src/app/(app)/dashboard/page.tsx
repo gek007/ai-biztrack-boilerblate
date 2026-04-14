@@ -104,10 +104,17 @@ export default function DashboardPage() {
   };
 
   return (
-    <div className="space-y-6 py-6">
+    <div className="space-y-8 py-2">
       {/* Page header */}
-      <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold tracking-tight">Dashboard</h1>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="space-y-1">
+          <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted-foreground">
+            Overview
+          </p>
+          <h1 className="font-display text-3xl font-semibold tracking-tight md:text-4xl">
+            Dashboard
+          </h1>
+        </div>
         <Select value={period} onValueChange={handlePeriodChange}>
           <SelectTrigger className="w-[160px]">
             <SelectValue placeholder="Select period" />

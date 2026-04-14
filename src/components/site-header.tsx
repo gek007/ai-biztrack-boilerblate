@@ -13,26 +13,30 @@ export function SiteHeader() {
         Skip to main content
       </a>
       <header
-        className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur-lg"
+        className="sticky top-0 z-40 border-b border-border/80 bg-background/75 shadow-sm shadow-primary/[0.03] backdrop-blur-xl supports-[backdrop-filter]:bg-background/65"
         role="banner"
       >
         <nav
-          className="container mx-auto px-4 h-16 flex justify-between items-center"
+          className="container mx-auto flex h-16 items-center justify-between px-4"
           aria-label="Main navigation"
         >
           <Link
             href="/"
-            className="flex items-center gap-2.5 group"
-            aria-label="BizTrack - Go to homepage"
+            className="group flex items-center gap-2.5"
+            aria-label="BizTrack — Money manager — Go to homepage"
           >
             <div
-              className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary text-primary-foreground transition-transform group-hover:scale-105"
+              className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-md shadow-primary/20 transition-transform duration-300 group-hover:scale-[1.03]"
               aria-hidden="true"
             >
               <Landmark className="h-4 w-4" />
             </div>
-            <span className="text-lg font-bold tracking-tight text-foreground">
+            <span className="font-display text-lg font-semibold tracking-tight text-foreground">
               Biz<span className="text-primary">Track</span>
+              <span className="font-sans font-medium text-primary">
+                {" "}
+                — Money manager
+              </span>
             </span>
           </Link>
 

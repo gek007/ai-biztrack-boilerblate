@@ -1,8 +1,8 @@
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
-import { auth } from "@/lib/auth";
-import { AppSidebar } from "@/components/biztrack/app-sidebar";
 import { AppHeader } from "@/components/biztrack/app-header";
+import { AppSidebar } from "@/components/biztrack/app-sidebar";
+import { auth } from "@/lib/auth";
 
 /**
  * Layout for authenticated app pages (dashboard, transactions, etc.).
@@ -28,12 +28,16 @@ export default async function AppLayout({
   }
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="relative min-h-screen bg-background">
+      <div
+        className="pointer-events-none fixed inset-0 -z-10 bg-mesh-hero opacity-50 dark:opacity-40"
+        aria-hidden="true"
+      />
       <AppHeader user={session.user} />
       <div className="flex min-h-[calc(100vh-4rem)]">
         {/* Desktop sidebar -- hidden below lg breakpoint, shown via Sheet in AppHeader */}
         <AppSidebar className="hidden lg:flex" />
-        <main className="flex-1 overflow-y-auto p-6">{children}</main>
+        <main className="flex-1 overflow-y-auto p-6 md:p-8">{children}</main>
       </div>
     </div>
   );
